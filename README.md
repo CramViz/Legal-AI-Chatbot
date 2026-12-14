@@ -1,70 +1,113 @@
-# Getting Started with Create React App
+# Legal AI Chatbot – Assistant juridique intelligent
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Présentation du projet
 
-## Available Scripts
+Legal AI Chatbot est une application web basée sur l'intelligence artificielle générative, développée dans le cadre d'un projet collaboratif à l'EPF Engineering School.
 
-In the project directory, you can run:
+L'objectif du projet est de concevoir un assistant conversationnel spécialisé dans le domaine juridique, capable de répondre aux questions des utilisateurs en s'appuyant sur une base documentaire.
 
-### `npm start`
+L'application combine un modèle de langage (LLM) accessible via l'API Mistral AI et une architecture RAG (Retrieval-Augmented Generation) afin de générer des réponses contextualisées à partir de documents pertinents.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Fonctionnalités principales
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- Assistant conversationnel basé sur l'intelligence artificielle générative.
+- Traitement des questions en langage naturel.
+- Recherche d'informations dans une base documentaire juridique.
+- Génération de réponses contextualisées.
+- Intégration de l'API Mistral AI.
+- Communication entre le frontend, le backend et la base de données.
+- Interface conversationnelle développée avec React.
 
-### `npm test`
+## Architecture RAG
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+L'application repose sur une architecture Retrieval-Augmented Generation permettant d'enrichir les réponses du modèle de langage avec des informations issues d'une base documentaire.
 
-### `npm run build`
+### Principe de fonctionnement
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+1. L'utilisateur formule une question depuis l'interface conversationnelle.
+2. Le système recherche les documents pertinents dans la base documentaire.
+3. Les informations récupérées enrichissent le contexte transmis au modèle de langage.
+4. Le modèle Mistral génère une réponse à partir de la question et du contexte fourni.
+5. La réponse est affichée dans l'interface utilisateur.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Cette approche vise à améliorer la pertinence des réponses et à limiter les hallucinations du modèle de langage.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Technologies utilisées
 
-### `npm run eject`
+| Technologie | Utilisation |
+|---|---|
+| React.js | Développement du frontend |
+| JavaScript | Logique applicative côté client |
+| Mistral AI API | Génération de réponses |
+| RAG | Recherche documentaire et enrichissement du contexte |
+| LLM | Compréhension et génération de langage naturel |
+| NLP | Traitement du langage naturel |
+| Base de données | Stockage et exploitation des données |
+| Create React App | Configuration de l'environnement frontend |
+| Git / GitHub | Gestion de versions et collaboration |
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Objectifs du projet
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- Développer une application intégrant un modèle de langage génératif.
+- Concevoir et mettre en œuvre une architecture RAG.
+- Exploiter une base documentaire pour contextualiser les réponses.
+- Intégrer une API d'intelligence artificielle dans une application web.
+- Assurer la communication entre les différentes couches de l'application.
+- Concevoir une interface conversationnelle intuitive.
+- Développer une solution d'intelligence artificielle appliquée à un domaine métier spécifique.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Installation et lancement
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Prérequis
 
-## Learn More
+- Node.js
+- npm
+- Git
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Installer les dépendances
 
-### Code Splitting
+Depuis le répertoire contenant le fichier package.json :
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+    npm install
 
-### Analyzing the Bundle Size
+### Lancer le frontend en mode développement
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+    npm start
 
-### Making a Progressive Web App
+L'application frontend est accessible à l'adresse :
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+http://localhost:3000
 
-### Advanced Configuration
+### Exécuter les tests
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+    npm test
 
-### Deployment
+### Générer une version de production
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+    npm run build
 
-### `npm run build` fails to minify
+La version optimisée de l'application est générée dans le dossier build.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## Compétences mobilisées
+
+- Intelligence artificielle générative.
+- Large Language Models (LLM).
+- Retrieval-Augmented Generation (RAG).
+- Natural Language Processing (NLP).
+- Intégration d'API d'intelligence artificielle.
+- Développement web full-stack.
+- Gestion de bases de données.
+- Architecture logicielle.
+- Travail en équipe et développement collaboratif.
+
+## Contexte
+
+Projet académique collaboratif réalisé dans le cadre de la formation d'ingénieur en informatique à l'EPF Engineering School.
+
+Ce projet illustre l'application de l'intelligence artificielle générative à une problématique métier concrète, en combinant recherche documentaire, modèles de langage et développement web.
+
+
+## Avertissement
+
+Cette application est un projet à vocation pédagogique. Les réponses générées par l'intelligence artificielle ne constituent pas des conseils juridiques professionnels et ne remplacent pas la consultation d'un spécialiste du droit.
